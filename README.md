@@ -104,14 +104,6 @@ The project helps in:
 - Environmental Research
 - Wildlife Conservation Decision Making
 
----
-
-## 📷 Dashboard Screenshot
-
-Add Screenshot Here
-
----
-
 ## 👨‍💻 Author
 
 *Md Sahanwaj Khan*
