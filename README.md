@@ -12,7 +12,7 @@ The objective of this project is to transform raw bird observation data into mea
 
 > Add your dashboard screenshot here
 
-![Dashboard Preview](dashboard.png)
+![Dashboard Preview](dashboard.png.png)
 
 ---
 
@@ -118,9 +118,9 @@ Add Screenshot Here
 
 MCA Student | Data Analytics Enthusiast | Power BI Developer
 
-📧 Email: your-email@gmail.com
+📧 Email: mdsahanwajkhan10@gmail.com
 
-🔗 LinkedIn: https://linkedin.com/in/your-profile
+🔗 LinkedIn: linkedin.com/in/md-sahanwaj-khan-8811782bb
 
 🔗 GitHub: https://github.com/Sahanwajkhan
 
